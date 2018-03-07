@@ -31,11 +31,11 @@ get-itemコマンドで実行できる。
 
 ### 全カラム取得
 --projection-expressionを指定しなければ、全カラムが取得できる。
-aws dynamodb --endpoint-url http://localhost:8000 query \
-	--table Movies \
-	--expression-attribute-names '{"#year": "year"}' \
-	--key-condition-expression "#year = :yyyy" \
-	--expression-attribute-values '{":yyyy": {"N": "2008"}}'
+> aws dynamodb --endpoint-url http://localhost:8000 query \
+>  --table Movies \
+>  --expression-attribute-names '{"#year": "year"}' \
+>  --key-condition-expression "#year = :yyyy" \
+>  --expression-attribute-values '{":yyyy": {"N": "2008"}}'
 
 ### 予約語を条件指定に使う場合
 カラム名の「year」はDynamoDBの予約語なので、そのままクエリーの条件指定に使うとエラーになる。
