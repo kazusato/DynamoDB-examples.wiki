@@ -3,7 +3,7 @@
 > aws dynamodb --endpoint-url http://localhost:8000
 
 ## CLIのエイリアス
-いちいち打つのが面倒なので、↓のようにしておく（ddbl: DynamoDBLocalのつもり。打ちやすければ何でもよい）。
+いちいち打つのが面倒なので、.bashrcで↓のようにしておく（ddbl: DynamoDBLocalのつもり。打ちやすければ何でもよい）。
 > alias ddbl='aws dynamodb --endpoint-url http://localhost:8000'
 
 ## テーブルの一覧取得
